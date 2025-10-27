@@ -1,0 +1,26 @@
+{
+	"explorerSort.rules": [
+		{
+			"name": "Auto-generated for **/src/**",
+			"pathPattern": "**/src/**",
+			"priorities": [
+				{
+					"condition": "name === 'features'",
+					"priority": 100
+				},
+				{
+					"condition": "name === 'app'",
+					"priority": 200
+				},
+				{
+					"condition": "name === 'pages'",
+					"priority": 200
+				},
+				{
+					"condition": "name === 'widgets'",
+					"priority": 200
+				}
+			]
+		}
+	]
+}
